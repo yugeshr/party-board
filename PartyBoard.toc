@@ -4,6 +4,7 @@
 ## Version: 0.4.7
 ## OptionalDeps: QuestieDB
 ## SavedVariables: PartyBoardSettings
+## X-License: MIT
 QuestData.lua
 Core.lua
 NativeProgress.lua
