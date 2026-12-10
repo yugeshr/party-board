@@ -1,0 +1,5 @@
+<!-- Key bindings: the game's Key Bindings > Party Board. Names are set in Board.lua. -->
+<Bindings>
+	<Binding name="PARTYBOARD_TOGGLE" category="Party Board">PartyBoard_Toggle()</Binding>
+	<Binding name="PARTYBOARD_SETTINGS" category="Party Board">PartyBoard_ToggleSettings()</Binding>
+</Bindings>

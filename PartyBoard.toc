@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Party Board
+## Notes: Live party quest logs and progress
+## Version: 0.4.7
+## OptionalDeps: QuestieDB
+## SavedVariables: PartyBoardSettings
+QuestData.lua
+Core.lua
+NativeProgress.lua
+Board.lua
